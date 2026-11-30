@@ -19,8 +19,8 @@ The assignment focuses on analysing business rules and converting them into an E
 
 | File | Description |
 |---|---|
-| `Prajwal Holla _ CampusBites _ ERD.pdf` | Complete assignment document with business rule analysis, ER diagram, validation and reflection. |
-| `Prajwal Holla_ERD.drawio` | Editable ER diagram source file. |
+| `Prajwal Holla _ CampusBites_ERD_Assignment.pdf` | Complete assignment document with business rule analysis, ER diagram, validation and reflection. |
+| `Prajwal Holla_CampusBites_ERD.drawio` | Editable ER diagram source file. |
 
 ## Concepts Covered
 
