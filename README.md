@@ -9,6 +9,8 @@ The assignment focuses on analysing business rules and converting them into an E
 ## Assignment Details
 
 - **Student Name:** Prajwal Holla BP
+- **Programme:** M.Tech
+- **Specialisation:** Cybersecurity
 - **Subject:** Database Management Systems (DBMS)
 - **Assignment:** Assignment 1 – CampusBites
 - **Tools Used:** Microsoft Word and diagrams.net (draw.io)
